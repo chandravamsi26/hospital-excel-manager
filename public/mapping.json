@@ -1,0 +1,12 @@
+{
+  "Australia": [
+    { "name": "Hospital Data 2024", "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_ID1/edit" },
+    { "name": "Emergency Services List", "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_ID2/edit" }
+  ],
+  "India": [
+    { "name": "Government Hospitals", "url": "https://docs.google.com/spreadsheets/d/1RVJGa7lWRrGlipWiiw_Zs1kgCmarqMRgIzKs50XfWjw/edit" }
+  ],
+  "Canada": [
+    { "name": "Hospital Beds Data", "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_ID4/edit" }
+  ]
+}
